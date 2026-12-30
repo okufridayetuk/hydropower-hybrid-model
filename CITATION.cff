@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Hydropower Hybrid Model"
+version: "0.1.0"
+date-released: "2026-12-30"
+authors:
+  - family-names: "Etuk"
+    given-names: "Oku Friday"
+repository-code: "https://github.com/okufridayetuk/hydropower-hybrid-model"
+license: MIT
